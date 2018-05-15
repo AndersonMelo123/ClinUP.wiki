@@ -1,7 +1,7 @@
 # ClinUP 
 **_Um UP na sua Saúde_**
 
-
+![logo](https://drive.google.com/file/d/1dKgwFQ_F95LLbglkMr8OEAmFNJJU3BYd/view?usp=sharing)
 
 * Git: https://github.com/AndersonMelo123/ClinUP
 
@@ -12,7 +12,7 @@
 
 ## Descrição
 
-A aplicação consiste em um aplicativo móvel cujo objetivo principal é oferecer um ambiente onde os usuários poderão localizar com praticidade os serviços de saúde da cidade de Garanhuns, como médicos, clínicas, laboratórios e hospitais. E também realizar o agendamento de suas consulta.
+O aplicativo tem como objetivo oferecer um ambiente onde os usuários poderão localizar com praticidade os serviços de saúde da cidade de Garanhuns, como médicos, clínicas, laboratórios e hospitais. E também realizar o agendamento de suas consulta.
 
 ## Desenvolvedores
 
