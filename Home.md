@@ -1,7 +1,4 @@
-# ClinUP 
-**_Um UP na sua Saúde_**
-
-![logo](https://drive.google.com/file/d/1dKgwFQ_F95LLbglkMr8OEAmFNJJU3BYd/view?usp=sharing)
+![logo](https://user-images.githubusercontent.com/18428146/40060344-bb4734dc-582c-11e8-81f3-22abbb908b70.png)
 
 * Git: https://github.com/AndersonMelo123/ClinUP
 
