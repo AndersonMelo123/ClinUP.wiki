@@ -24,9 +24,7 @@ O contrato nada mais é que uma interface contendo os métodos de UI (que altera
 
 Com a criação deste contrato já conseguimos planejar a estruturação do nosso código quebrado em diferentes métodos, o que ajuda a prevenir o famoso código spaghetti. A view deverá ser burra, isso significa que a activity/fragment terá métodos que alteram a UI mas é a Presenter que controlará a execução deles. Ou seja, uma View sabe exibir/esconder itens da tela (por exemplo), mas é a Presenter que diz quando e como ela irá fazê-los.
 
-Isso também traz outra vantagem: o desacoplamento. Diminuímos a dependência entre as classes, afinal estamos dependendo de uma abstração (contrato), e não da classe concreta (que contém a implementação). Caso precise refatorar a View ou a Presenter é só fazer uma nova implementação baseado no contrato que a substituição ocorrerá sem grandes problemas. Além disso, o desacoplamento nos permite reali
-***
-zar testes automatizados em nosso app.
+Isso também traz outra vantagem: o desacoplamento. Diminuímos a dependência entre as classes, afinal estamos dependendo de uma abstração (contrato), e não da classe concreta (que contém a implementação). Caso precise refatorar a View ou a Presenter é só fazer uma nova implementação baseado no contrato que a substituição ocorrerá sem grandes problemas. Além disso, o desacoplamento nos permite realizar testes automatizados em nosso app.
 
 
 ***
