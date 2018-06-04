@@ -2,7 +2,7 @@
 
 > [**Sobre**](https://github.com/AndersonMelo123/ClinUP/wiki/About)
 
-> [**Equipe**](https://github.com/AndersonMelo123/ClinUP/wiki/Developers)
+> [**Equipe**](https://github.com/AndersonMelo123/ClinUP/wiki/Equipe)
 
 > [**Arquitetura do Sistema**](https://github.com/AndersonMelo123/ClinUP/wiki/Arquitetura)
 
