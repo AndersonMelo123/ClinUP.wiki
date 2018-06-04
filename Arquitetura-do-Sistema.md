@@ -12,11 +12,11 @@ View é uma interface que exibe de fato os dados (o modelo) e guia os comandos d
 A interface Presenter atua sobre a Model e a View. Ela recupera os dados dos repositórios (modelo), e os formata para exibi-los na View.
 
 
-A **Model**é a camada responsável pela modelagem e manipulação de dados do app. Classes POJO (com atributos públicos) e Beans (com atributos privados e getters/setters) são usadas para modelar dados que vieram de uma fonte remota (JSON de uma API Rest, por exemplo) e que vão ser armazenadas numa base de dados no app.
+A **Model** é a camada responsável pela modelagem e manipulação de dados do app. Classes POJO (com atributos públicos) e Beans (com atributos privados e getters/setters) são usadas para modelar dados que vieram de uma fonte remota (JSON de uma API Rest, por exemplo) e que vão ser armazenadas numa base de dados no app.
 
 A **View**(Activity/Fragment) é a camada responsável por exibir os dados da model na UI e capturar as interações do usuário com o app.
 
-A **Presenter**trabalha como um controlador entre a Model e a View. Ela será responsável por capturar as ações do usuário com a UI, capturar os dados da Model e devolver para a UI. Geralmente, é criado um contrato entre a View e a Presenter para deixar a responsabilidade de cada uma bem definida.
+A **Presenter** trabalha como um controlador entre a Model e a View. Ela será responsável por capturar as ações do usuário com a UI, capturar os dados da Model e devolver para a UI. Geralmente, é criado um contrato entre a View e a Presenter para deixar a responsabilidade de cada uma bem definida.
 
 ## O Contrato
 
