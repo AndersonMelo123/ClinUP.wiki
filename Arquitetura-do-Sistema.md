@@ -2,7 +2,7 @@
 
 ![](https://i.stack.imgur.com/TX2kX.png)
 
-O MVP nos ajuda a separar nosso código em camadas para termos um código melhor estruturado.
+O **MVP** nos ajuda a separar nosso código em camadas para termos um código melhor estruturado.
 
 Definição padrão:
 
