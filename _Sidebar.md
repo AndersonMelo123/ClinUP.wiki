@@ -4,7 +4,7 @@
 
 > [**Equipe**](https://github.com/AndersonMelo123/ClinUP/wiki/Developers)
 
-> [**Arquitetura do Sistema**]()
+> [**Arquitetura do Sistema**](https://github.com/AndersonMelo123/ClinUP/wiki/Arquitetura)
 
 > [**Banco de Dados**](https://github.com/AndersonMelo123/ClinUP/wiki/Banco-de-Dados)
 
