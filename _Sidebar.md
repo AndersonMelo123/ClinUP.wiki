@@ -4,6 +4,8 @@
 
 > [**Equipe**](https://github.com/AndersonMelo123/ClinUP/wiki/Equipe)
 
+> [**Artefatos de Negócio**]()
+
 > [**Arquitetura do Sistema**](https://github.com/AndersonMelo123/ClinUP/wiki/Arquitetura-do-Sistema)
 
 > [**Banco de Dados**](https://github.com/AndersonMelo123/ClinUP/wiki/Banco-de-Dados)
