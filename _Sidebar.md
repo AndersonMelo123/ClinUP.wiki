@@ -10,8 +10,8 @@
 
 > [**Matriz de Valor**](https://github.com/AndersonMelo123/ClinUP/wiki/Matriz-de-Avalia%C3%A7%C3%A3o-de-Valor)
 
-> [**Testes**](https://github.com/AndersonMelo123/ClinUP/wiki/Testes)
-
 > [**Métricas de Produtividades**]()
 
 > [**Tabela de Riscos**](https://github.com/AndersonMelo123/ClinUP/wiki/Tabela-de-Riscos)
+
+> [**Testes**](https://github.com/AndersonMelo123/ClinUP/wiki/Testes)
