@@ -14,4 +14,4 @@
 
 > [**Métricas de Produtividades**]()
 
-> [**Tabela de Riscos**]()
+> [**Tabela de Riscos**](https://github.com/AndersonMelo123/ClinUP/wiki/Tabela-de-Riscos)
