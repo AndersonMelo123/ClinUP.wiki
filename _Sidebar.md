@@ -13,3 +13,5 @@
 > [**Testes**](https://github.com/AndersonMelo123/ClinUP/wiki/Testes)
 
 > [**Métricas de Produtividades**]()
+
+> [**Tabela de Riscos**]()
