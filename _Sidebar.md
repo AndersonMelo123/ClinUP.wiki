@@ -6,9 +6,9 @@
 
 > [**Arquitetura do Sistema**](https://github.com/AndersonMelo123/ClinUP/wiki/Arquitetura-do-Sistema)
 
-> [**Métrica de produtividade**] ()
+> [**Métrica de produtividade**]
 
-> [**Tabela de Riscos**] ()
+> [**Tabela de Riscos**]
 
 > [**Banco de Dados**](https://github.com/AndersonMelo123/ClinUP/wiki/Banco-de-Dados)
 
