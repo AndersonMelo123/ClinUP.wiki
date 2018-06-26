@@ -1,1 +1,1 @@
-Tabela
+![tabela de riscos](https://user-images.githubusercontent.com/33559385/41933410-28d93920-795a-11e8-96ee-32d894827cc6.jpg)
