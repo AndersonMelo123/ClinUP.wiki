@@ -10,7 +10,7 @@
 
 > [**Matriz de Valor**](https://github.com/AndersonMelo123/ClinUP/wiki/Matriz-de-Avalia%C3%A7%C3%A3o-de-Valor)
 
-> [**Métricas de Produtividades**](https://github.com/AndersonMelo123/ClinUP/wiki/M%C3%A9tricas-de-Produtividade)
+> [**Métricas de Produtividade**](https://github.com/AndersonMelo123/ClinUP/wiki/M%C3%A9tricas-de-Produtividade)
 
 > [**Tabela de Riscos**](https://github.com/AndersonMelo123/ClinUP/wiki/Tabela-de-Riscos)
 
