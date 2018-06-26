@@ -10,3 +10,4 @@ Os gráficos do GitHub facilitam na questão de produtividade por membro da equi
 
 * Tela Inical
 ![tela do git graficos](https://user-images.githubusercontent.com/33559385/41937878-ec2bfd1a-7967-11e8-97f4-a8686132d264.jpg)
+Na seguinte tela podemos ver a quantidade de commits realizados pela equipe como também os 
