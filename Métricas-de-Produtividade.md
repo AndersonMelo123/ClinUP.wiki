@@ -5,4 +5,5 @@ Os seguintes gráficos do Pivotal Tracker permitem visualizar a velocidade de de
 
 ## GitHub
 
-* 
+* [GitHub](https://github.com/AndersonMelo123/ClinUP/pulse/monthly)
+Os gráficos do GitHub facilitam na questão de produtividade por membro da equipe, tornando assim mais eficaz a verificação de quais membros estão realizando as atividades propostas. Alguns gráficos do github focam no fator quantitativo dos membros que fazem parte do repositório mostrando as atividades realizadas, como: commits, merge e pull realizados no repositório, detalhando quais arquivos foram alterados ou submetidos no projeto durante a fazer de desenvolvimento. Por essa razão essa métrica de produtividade foi selecionada.
