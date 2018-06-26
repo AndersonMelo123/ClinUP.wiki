@@ -4,10 +4,10 @@
 
 > [**Equipe**](https://github.com/AndersonMelo123/ClinUP/wiki/Equipe)
 
-> [**Artefatos de Negócio**]()
-
 > [**Arquitetura do Sistema**](https://github.com/AndersonMelo123/ClinUP/wiki/Arquitetura-do-Sistema)
 
 > [**Banco de Dados**](https://github.com/AndersonMelo123/ClinUP/wiki/Banco-de-Dados)
 
 > [**Matriz de Valor**](https://github.com/AndersonMelo123/ClinUP/wiki/Matriz-de-Avalia%C3%A7%C3%A3o-de-Valor)
+
+> [**Testes**]()
