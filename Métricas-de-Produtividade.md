@@ -3,7 +3,7 @@
 * [Pivotal Tracker](https://www.pivotaltracker.com/reports/v2/projects/2170542/overview)
 Os seguintes gráficos do Pivotal Tracker permitem visualizar a velocidade de desenvolvimento das US(Users Stories), mostra também o tempo gasto para cada tarefa selecionada e com isso melhora e agiliza o desenvolvimento do projeto. Por ser uma ferramenta de colaboração que compartilha backlogs e prioriza o tempo de desenvolvimento tanto por inicializar uma atividade como finalizar a mesma, essa métrica foi selecionada pela equipe.
 
-![tela inicial pivotal](https://user-images.githubusercontent.com/33559385/41939827-4996bac6-796d-11e8-93a5-1dd1541a6094.jpg)
+![tela inicial pivotal](https://user-images.githubusercontent.com/33559385/41940051-de85c17c-796d-11e8-81a0-6ec92297dd09.jpg)
 
 ![segunda imagem pivotal](https://user-images.githubusercontent.com/33559385/41940010-c6c54ac6-796d-11e8-9220-b06c549e2649.jpg)
 
