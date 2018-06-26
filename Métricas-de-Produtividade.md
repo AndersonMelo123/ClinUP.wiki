@@ -9,8 +9,8 @@ Os seguintes gráficos do Pivotal Tracker permitem visualizar a velocidade de de
 Os gráficos do GitHub facilitam na questão de produtividade por membro da equipe, tornando assim mais eficaz a verificação de quais membros estão realizando as atividades propostas. Alguns gráficos do github focam no fator quantitativo dos membros que fazem parte do repositório, mostrando as atividades realizadas como: commits, merges, pulls e tráfegos realizados no repositório, detalhando quais arquivos foram atualizados ou submetidos no projeto durante a fase de desenvolvimento. Por essa razão esta métrica de produtividade foi escolhida.
 
 * Tela Inical
-![tela do git graficos](https://user-images.githubusercontent.com/33559385/41937878-ec2bfd1a-7967-11e8-97f4-a8686132d264.jpg)
 Na seguinte tela podemos ver a quantidade de commits, merges e pulls realizados pela equipe como também os alguns detalhes quantitativos de tarefas por autor. 
+![tela do git graficos](https://user-images.githubusercontent.com/33559385/41937878-ec2bfd1a-7967-11e8-97f4-a8686132d264.jpg)
 
 * Contribuidores
 
