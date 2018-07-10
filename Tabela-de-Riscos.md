@@ -1,1 +1,1 @@
-![tabela de riscos](https://user-images.githubusercontent.com/33559385/41933649-e069490e-795a-11e8-8e8c-4435849bfdfc.jpg)
+![image](https://user-images.githubusercontent.com/33559385/42533910-98377590-8461-11e8-9ddf-d3c70d4b8058.png)
