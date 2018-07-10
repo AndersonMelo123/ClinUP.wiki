@@ -8,5 +8,5 @@
 * [Vídeos](https://drive.google.com/open?id=1JiVKKPmX-f3XdbTtLAUVHww-sMDJSwrd)
 
 ### Teste de Usabilidade - Release 2
-*
-*
+* Tarefas de usabilidade
+* Vídeos
