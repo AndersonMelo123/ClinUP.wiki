@@ -14,4 +14,4 @@
 
 > [**Tabela de Riscos**](https://github.com/AndersonMelo123/ClinUP/wiki/Tabela-de-Riscos)
 
-> [**Testes**](https://github.com/AndersonMelo123/ClinUP/wiki/Testes)
+> [**Testes**](https://github.com/AndersonMelo123/ClinUP/wiki/Testes-de-Usabilidade)
