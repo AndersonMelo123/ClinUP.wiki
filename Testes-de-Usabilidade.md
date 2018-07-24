@@ -20,3 +20,4 @@ Histórias de Usuário: #158058021 e #158057999
 Histórias de Usuário: #158057980, #158058018 e #158058809
 * [Tarefas de usabilidade](https://docs.google.com/document/d/1W8d92WCndQUHAT7VSLm9kwFzKX_Vcd0Cs4Rk4t6NZow/edit?usp=sharing)
 * [Vídeos](https://drive.google.com/open?id=1o-yVIjxTlSP--I7QjwjbPtkN74n0uOjI)
+## [Testes](https://github.com/AndersonMelo123/ClinUP/commit/ad43cbe45eb983148a5bd43483d68cc8c352eb25)
