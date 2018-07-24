@@ -14,3 +14,9 @@ Histórias de Usuário: #158195991 e #158058823
 Histórias de Usuário: #158058021 e #158057999
 * [Tarefas de usabilidade](https://docs.google.com/document/d/1pt66dPo8Ipa2NjPHW9BQETehVKMNWxP17wMRStBHPHA/edit?usp=sharing)
 * [Vídeos](https://drive.google.com/open?id=1J-GZD3U6BRTTymCmgo2cTBL0XLFhB853)
+
+### Teste de Usabilidade - Release 3
+
+Histórias de Usuário: #158057980, #158058018 e #158058809
+* [Tarefas de usabilidade](https://docs.google.com/document/d/1W8d92WCndQUHAT7VSLm9kwFzKX_Vcd0Cs4Rk4t6NZow/edit?usp=sharing)
+* [Vídeos](https://drive.google.com/open?id=1o-yVIjxTlSP--I7QjwjbPtkN74n0uOjI)
