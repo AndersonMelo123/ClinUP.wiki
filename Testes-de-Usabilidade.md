@@ -19,9 +19,9 @@ Histórias de Usuário: #158057980, #158058018 e #158058809
 * [Vídeos](https://drive.google.com/open?id=1o-yVIjxTlSP--I7QjwjbPtkN74n0uOjI)
 * [Testes Espresso](https://github.com/AndersonMelo123/ClinUP/commit/ad43cbe45eb983148a5bd43483d68cc8c352eb25)
 
-### Teste de Usabilidade - Release 4 [AINDA NÃO DISPONÍVEL]
+### Teste de Usabilidade - Release 4
 
 Histórias de Usuário: #158058025, #158058834, #158058023, #158057985 e #158058933
-* [Tarefas de usabilidade]
-* [Vídeos]
+* [Tarefas de usabilidade](https://docs.google.com/document/d/1_B8AztLmVS9ZudL5xNX-MX6ZfSDJH01bFUEY7RixYeY/edit?usp=sharing)
+* [Vídeos](https://drive.google.com/open?id=1cwpuxcki0bAO_uvdBxHwGoS8L6MqQNL2)
 * [Testes Espresso]
