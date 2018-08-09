@@ -26,7 +26,7 @@ Histórias de Usuário: #158058025, #158058834, #158058023, #158057985 e #158058
 * [Vídeos](https://drive.google.com/open?id=1cwpuxcki0bAO_uvdBxHwGoS8L6MqQNL2)
 * [Testes Espresso](https://github.com/AndersonMelo123/ClinUP/tree/master/app/src/test/java/br/com/projetofragmeto/clinup/model)
 
-### Teste de Usabilidade - Release 5
+### Teste de Usabilidade - Release 5 [AINDA NÃO DISPONÍVEL]
 
 Histórias de Usuário: 
 * [Tarefas de usabilidade]
