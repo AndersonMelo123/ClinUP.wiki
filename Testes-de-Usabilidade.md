@@ -28,6 +28,6 @@ Histórias de Usuário: #158058025, #158058834, #158058023, #158057985 e #158058
 
 ### Teste de Usabilidade - Release 5
 
-Histórias de Usuário: #158058794, #158057994, #158057989 #159935377, #159613698 e #159929874
+Histórias de Usuário: #158057989,#158057994, #159935377, #159613698 e #159929874
 * [Tarefas de usabilidade](https://docs.google.com/document/d/1DonF5OOuIruHipxKuXOGFYp-CYWb0-nE0cS-N2lOsbA/edit?usp=sharing)
 * [Vídeos](https://drive.google.com/open?id=1cbTIHpZS8r2gP2slajMVOar1mOyd1gcP)
