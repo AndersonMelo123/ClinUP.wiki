@@ -34,7 +34,7 @@ Histórias de Usuário: #158057989, #158057994, #159935377, #159613698 e #159929
 
 ### Teste de Usabilidade - Release 6 (SERÁ DISPONÍVEL EM BREVE)
 
-Histórias de Usuário: #158058027[EM ABERTO]
+Histórias de Usuário: #158058027 [EM ABERTO]
 * [Tarefas de usabilidade]
 * [Vídeos]
 * [Testes Espresso]
