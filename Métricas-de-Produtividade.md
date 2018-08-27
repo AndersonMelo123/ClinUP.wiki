@@ -20,7 +20,9 @@ Na seguinte tela podemos ver a quantidade de commits, merges e pulls realizados 
 * Contribuidores
 
 A seguir podemos visualizar os contribuidores do projeto até o momento, como também informações de atividades realizadas.
-![contribuidores](https://user-images.githubusercontent.com/33559385/41938555-bddd237e-7969-11e8-80eb-890ccac2f0b7.jpg)
+![image](https://user-images.githubusercontent.com/33559385/44692633-2fb4c000-aa3a-11e8-9479-fe1ee8b71f45.png)
+
+
 
 * Network
 
