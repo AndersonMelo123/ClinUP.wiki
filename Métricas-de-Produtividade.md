@@ -15,8 +15,7 @@ Os gráficos do GitHub facilitam na questão de produtividade por membro da equi
 * Tela Inicial
 
 Na seguinte tela podemos ver a quantidade de commits, merges e pulls realizados pela equipe como também os alguns detalhes quantitativos de tarefas por autor. 
-![tela inicial](https://user-images.githubusercontent.com/33559385/41938773-6403976a-796a-11e8-83f5-d30b996f589a.jpg)
-
+![image](https://user-images.githubusercontent.com/33559385/44692561-d8165480-aa39-11e8-8f9e-13d1534ac337.png)
 
 * Contribuidores
 
