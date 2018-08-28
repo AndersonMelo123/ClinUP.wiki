@@ -16,6 +16,6 @@
 
 * **Chat:** Os aplicativos analisados não oferecem a opção de chat, o ClinUP disponibilizará essa opção para que os pacientes entrem em contato com os profissionais para solicitar informações e esclarecer dúvidas casos necessário.
 
-* **Comunicação:** Os aplicativos concorrentes não dispõe da opção de chat que será uma forma a mais de comunicação entre paciente e médico/clinica oferecido pelo ClinUP.
+* **Comunicação:** Os aplicativos concorrentes não dispõe da opção de chat que será uma forma a mais de comunicação entre paciente e médico/clinica e que ainda não foi desenvolvido pelo aplicativo do ClinUP e por esse motivo ainda não dispomos dessa funcionalidade.
 
-* **Histórico:** O aplicativo CatalogoMed não permite ao usuários visualizar o seu histórico de consultas, o Doctoralia permite isso mas com algumas limitações, o ClinUP permitirá aos usuários visualizar facilmente o seu histórico de consultas e exames agendados.
+* **Histórico:** O aplicativo CatalogoMed não permite ao usuários visualizar o seu histórico de consultas, o Doctoralia permite isso mas com algumas limitações, o ClinUP permitirá isso com a integração do projeto web que ainda será desenvolvido em breve, porém para o atual cenário ainda não é permitido visualizar históricos de consultas apenas e consultas agendadas.
