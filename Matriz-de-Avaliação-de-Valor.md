@@ -1,4 +1,4 @@
-![matriz](https://user-images.githubusercontent.com/18428146/40093816-3afcf014-589a-11e8-9a91-d1f10639c9dd.png)
+![image](https://user-images.githubusercontent.com/33559385/44693895-f6338300-aa40-11e8-9059-802018e7288d.png)
 
 * **Sistema Web:** Os concorrentes analisados dispõe de aplicativo e sistema web, que permite a realização de pesquisas e agendamentos, enquanto que o ClinUP oferecerá apenas o aplicativo mobile inicialmente.
 
