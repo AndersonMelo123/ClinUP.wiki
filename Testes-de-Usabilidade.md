@@ -37,4 +37,4 @@ Histórias de Usuário: #158057989, #158057994, #159935377, #159613698 e #159929
 Histórias de Usuário: #158058027 [EM ABERTO]
 * [Tarefas de usabilidade]
 * [Vídeos]
-* [Testes Espresso]
+* [Testes Espresso](https://github.com/AndersonMelo123/ClinUP/tree/master/app/src/androidTest/java/br/com/projetofragmeto/clinup)
