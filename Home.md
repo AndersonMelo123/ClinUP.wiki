@@ -1,16 +1,16 @@
 ![logo](https://user-images.githubusercontent.com/18428146/40060344-bb4734dc-582c-11e8-81f3-22abbb908b70.png)
 
-* Git: https://github.com/AndersonMelo123/ClinUP
+* [Git](https://github.com/AndersonMelo123/ClinUP)
 
-* Pitch: https://www.youtube.com/watch?v=WIPjDveZ0E8
+* [Pitch](https://drive.google.com/open?id=1sOvlmNo-qO1ND6uhZGhBpzAcpZJekOAG)
 
-* Canvas: https://drive.google.com/open?id=1c1FXy9YyrwXYHtWGdbFbrGNzQ3ALzvJC
+* [Canvas](https://drive.google.com/open?id=1c1FXy9YyrwXYHtWGdbFbrGNzQ3ALzvJC)
 
 
 
 ***
 ### Protótipos de Telas
 
-https://xd.adobe.com/view/11f223b4-64c9-48a6-5b1e-f48e9a25096c-67c3/?fullscreen
+* [Protótipo](https://xd.adobe.com/view/11f223b4-64c9-48a6-5b1e-f48e9a25096c-67c3/?fullscreen)
 
 
