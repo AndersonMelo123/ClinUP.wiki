@@ -34,7 +34,6 @@ Histórias de Usuário: #158057989, #158057994, #159935377, #159613698 e #159929
 
 ### Teste de Usabilidade - Release 6 
 
-Histórias de Usuário: #158058027
 * [Tarefas de usabilidade](https://docs.google.com/document/d/107ocURa-UnsDg4H0eVNtvfGdxGZ7Sbq2YQ83GYzaH7w/edit?usp=sharing)
 * [Vídeos](https://drive.google.com/drive/folders/1HOFoMBEqpzCo1BkNKRUSv7Ft1lvAVyQi)
 * [Testes Espresso](https://github.com/AndersonMelo123/ClinUP/tree/master/app/src/androidTest/java/br/com/projetofragmeto/clinup)
